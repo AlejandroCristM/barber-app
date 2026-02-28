@@ -2,14 +2,14 @@ import Image from "next/image"
 
 const barbers = [
   {
-    name: "Santiago Restrepo",
+    name: "Daniel",
     image: "/images/barber-1.jpg",
     specialty: "Fade & Dise\u00f1o",
     description:
       "Especialista en degradados de precisi\u00f3n y dise\u00f1os art\u00edsticos. M\u00e1s de 8 a\u00f1os perfeccionando el arte del fade.",
   },
   {
-    name: "Mateo Rios",
+    name: "Giovanny",
     image: "/images/barber-2.jpg",
     specialty: "Barba & Corte Cl\u00e1sico",
     description:
